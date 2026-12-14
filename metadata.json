@@ -1,0 +1,10 @@
+{
+  "name": "Remix NewRemix ULTRA PRO PLUS TEAM ENTERPRISE MAX GO VIP SuB",
+  "description": "A high-aesthetic, SillyTavern-inspired interface for Gemini API with Red Team and Advanced functionality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "C7": [],
+  "Xp": []
+}

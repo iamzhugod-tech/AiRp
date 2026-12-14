@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Tavern Red</title>
+    <meta name="description" content="A high-aesthetic, SillyTavern-inspired interface for Gemini API with Red Team and Advanced functionality." />
+    <meta property="og:title" content="Gemini Tavern Red" />
+    <meta property="og:description" content="A high-aesthetic, SillyTavern-inspired interface for Gemini API with Red Team and Advanced functionality." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+      // Prevent unwanted page reloads from Vite HMR or other sources
+      const originalReload = window.location.reload;
+      window.location.reload = function() {
+        console.log("Blocked unwanted page reload.");
+      };
+      
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Nunito', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            },
+            colors: {
+              'tavern-dark': '#0b0f19',
+              'tavern-panel': 'rgba(20, 25, 35, 0.85)',
+              'tavern-glass': 'rgba(15, 20, 30, 0.6)',
+              'tavern-accent': '#6ea8fe',
+              'tavern-danger': '#ff6b6b',
+            },
+            animation: {
+              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #050505;
+        color: #e2e8f0;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: rgba(0,0,0,0.3); 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #374151; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #4b5563; 
+      }
+      .glass-panel {
+        background: rgba(18, 24, 38, 0.75);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
